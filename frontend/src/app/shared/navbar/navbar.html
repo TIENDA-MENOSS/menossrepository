@@ -1,35 +1,61 @@
+
 <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
   <div class="container">
-    <a class="navbar-brand d-flex align-items-center" routerLink="/">
-  <img
-    src="/logo.png"
-    alt="Logo de MENOSS"
-    height="45"
-    class="me-2"
-  >
-</a>
 
-    <div class="navbar-nav">
-      <a class="nav-link" routerLink="/" routerLinkActive="active"
-         [routerLinkActiveOptions]="{ exact: true }">
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
+      <img
+        src="/logo.png"
+        alt="Logo de MENOSS"
+        height="45"
+        class="me-2"
+      >
+    </a>
+
+    <div class="navbar-nav ms-auto d-flex flex-row align-items-center gap-2">
+
+      <a
+        class="nav-link"
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }">
         Inicio
       </a>
 
-      <a class="nav-link" routerLink="/productos" routerLinkActive="active">
+      <a
+        class="nav-link"
+        routerLink="/productos"
+        routerLinkActive="active">
         Productos
       </a>
 
-      <a class="nav-link" routerLink="/categorias" routerLinkActive="active">
+      <a
+        class="nav-link"
+        routerLink="/categorias"
+        routerLinkActive="active">
         Categorías
       </a>
 
-      <a class="nav-link" routerLink="/clientes" routerLinkActive="active">
+      <a
+        class="nav-link"
+        routerLink="/clientes"
+        routerLinkActive="active">
         Clientes
       </a>
 
-      <a class="nav-link" routerLink="/pedidos" routerLinkActive="active">
+      <a
+        class="nav-link"
+        routerLink="/pedidos"
+        routerLinkActive="active">
         Pedidos
       </a>
+
+      <button
+        type="button"
+        class="btn btn-light btn-sm text-danger fw-bold ms-3"
+        (click)="cerrarSesion()">
+        Cerrar sesión
+      </button>
+
     </div>
   </div>
 </nav>

@@ -10,7 +10,7 @@
 <title>MENOSS | Tu tienda virtual</title>
 
 <style>
-    
+
 nav span {
     color: #333;
     font-weight: bold;
@@ -366,7 +366,7 @@ footer p {
              alt="Logo de MENOSS">
     </a>
 
-    
+
 <nav>
     <a href="/">Inicio</a>
     <a href="#categorias">Categorías</a>
@@ -374,8 +374,8 @@ footer p {
 
     <!-- USUARIO NO AUTENTICADO -->
     <th:block th:if="${usuarioNombre == null}">
-        <a href="http://localhost:8080/registro">Registrarse</a>
-        <a href="http://localhost:8080/login">Iniciar sesión</a>
+        <a href="/registro">Registrarse</a>
+        <a href="/login">Iniciar sesión</a>
     </th:block>
 
     <!-- USUARIO AUTENTICADO -->

@@ -1,5 +1,10 @@
-<app-navbar></app-navbar>
 
-<main class="container py-4">
+@if (!router.url.startsWith('/login')) {
+  <app-navbar></app-navbar>
+
+  <main class="container py-4">
+    <router-outlet></router-outlet>
+  </main>
+} @else {
   <router-outlet></router-outlet>
-</main>
+}

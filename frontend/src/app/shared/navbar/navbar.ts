@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+
+import { Component, inject } from '@angular/core';
+import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
   selector: 'app-navbar',
@@ -8,4 +9,15 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   templateUrl: './navbar.html',
   styleUrl: './navbar.css'
 })
-export class Navbar {}
+export class Navbar {
+
+  private router = inject(Router);
+
+  cerrarSesion(): void {
+    // Eliminar el token JWT del administrador
+    sessionStorage.removeItem('menoss_admin_token');
+
+    // Redirigir al inicio de sesión
+    this.router.navigateByUrl('/login');
+  }
+}
